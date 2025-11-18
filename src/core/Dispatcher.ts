@@ -115,7 +115,11 @@ export class Dispatcher {
 
       for (const handlerConfig of handlers) {
         const timeout = handlerConfig.options?.timeout ?? this.config.defaultTimeout;
-        const result = await this.executeHandler<T, R>(message, handlerConfig, timeout);
+        const result = await this.executeHandler<T, R>(
+          message,
+          handlerConfig as Handler<T, R>,
+          timeout
+        );
         results.push(result);
       }
 

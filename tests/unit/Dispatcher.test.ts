@@ -1,6 +1,6 @@
 import { Dispatcher } from '../../src/core/Dispatcher';
 import { MessageFactory } from '../../src/utils';
-import { Message, HandlerNotFoundError } from '../../src/types';
+import { HandlerNotFoundError } from '../../src/types';
 
 describe('Dispatcher', () => {
   let dispatcher: Dispatcher;

@@ -44,7 +44,9 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.3.3"
   },
-  "dependencies": {},
+  "dependencies": {
+    "tslib": "^2.8.1"
+  },
   "engines": {
     "node": ">=16.0.0"
   }

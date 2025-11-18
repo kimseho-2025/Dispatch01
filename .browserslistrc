@@ -1,0 +1,11 @@
+# Browsers that we support
+
+# Modern browsers
+> 0.5%
+last 2 versions
+Firefox ESR
+not dead
+
+# Exclude very old browsers
+not IE 11
+not op_mini all
